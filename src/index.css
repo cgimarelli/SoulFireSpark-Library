@@ -1,0 +1,172 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'Baron';
+  src: url('/fonts/baron-regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Baron';
+  src: url('/fonts/baron-bold.otf') format('opentype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Baron';
+  src: url('/fonts/baron-black.otf') format('opentype');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Baron Neue';
+  src: url('/fonts/baron-regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Baron Neue';
+  src: url('/fonts/baron-bold.otf') format('opentype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Baron Neue';
+  src: url('/fonts/baron-black.otf') format('opentype');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@layer base {
+  body {
+    font-family: 'Baron', 'Baron Neue', sans-serif;
+    background-color: #0d0b12;
+    color: #ede9f5;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    letter-spacing: 0.03em;
+  }
+
+  h1, h2, h3, h4, h5, h6, .font-serif-title, .font-baron {
+    font-family: 'Baron', 'Baron Neue', sans-serif;
+    letter-spacing: 0.05em;
+  }
+
+  .font-body-serif {
+    font-family: 'Lora', Georgia, serif;
+  }
+}
+
+/* Custom Sleek Dark Bookshelf Textures */
+.wood-shelf-dark {
+  background: linear-gradient(180deg, #1c1524 0%, #120e18 50%, #09070c 100%);
+  box-shadow: 
+    inset 0 1px 2px rgba(255, 255, 255, 0.1),
+    inset 0 -2px 4px rgba(0, 0, 0, 0.7),
+    0 12px 24px -4px rgba(0, 0, 0, 0.9),
+    0 4px 8px rgba(0, 0, 0, 0.6);
+}
+
+.wood-shelf-plank {
+  background: linear-gradient(180deg, #241a2e 0%, #171020 40%, #0e0914 100%);
+  position: relative;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.7);
+}
+
+.wood-shelf-plank::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, 
+    rgba(93, 42, 91, 0.3) 0%, 
+    rgba(76, 167, 207, 0.5) 25%, 
+    rgba(255, 189, 89, 0.6) 50%, 
+    rgba(165, 72, 255, 0.5) 75%, 
+    rgba(0, 196, 204, 0.3) 100%
+  );
+}
+
+.wood-shelf-under {
+  background: linear-gradient(180deg, #09060c 0%, #040306 100%);
+  box-shadow: 0 14px 20px -3px rgba(0, 0, 0, 0.85);
+}
+
+.wood-wall-bg {
+  background-color: #0d0b12;
+  background-image: 
+    radial-gradient(ellipse at 50% 10%, rgba(100, 34, 184, 0.16) 0%, transparent 65%),
+    radial-gradient(circle at 15% 50%, rgba(93, 42, 91, 0.12) 0%, transparent 50%),
+    radial-gradient(circle at 85% 60%, rgba(0, 147, 174, 0.10) 0%, transparent 50%),
+    linear-gradient(180deg, #100d17 0%, #0a080e 100%);
+}
+
+/* Book Spine Effects */
+.book-spine {
+  position: relative;
+  transition: transform 0.25s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.25s ease;
+  transform-origin: bottom center;
+}
+
+.book-spine:hover {
+  transform: translateY(-16px) scale(1.04);
+  z-index: 30;
+}
+
+.book-spine-groove {
+  background: linear-gradient(90deg, 
+    rgba(0,0,0,0.6) 0%, 
+    rgba(255,255,255,0.2) 15%, 
+    rgba(0,0,0,0.2) 30%, 
+    transparent 50%, 
+    rgba(255,255,255,0.12) 85%, 
+    rgba(0,0,0,0.7) 100%
+  );
+}
+
+/* Vibrant Gold & Color Accents */
+.gold-foil {
+  background: linear-gradient(135deg, #ffbd59 0%, #ffa53b 40%, #ff751f 70%, #ffbd59 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 0 1px 2px rgba(0,0,0,0.6);
+}
+
+.neon-cyan-foil {
+  background: linear-gradient(135deg, #00c4cc 0%, #4ca7cf 50%, #a548ff 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(13, 11, 18, 0.8);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2b2138;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #47345c;
+}

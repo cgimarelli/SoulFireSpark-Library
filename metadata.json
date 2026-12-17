@@ -1,0 +1,8 @@
+{
+  "name": "SoulFireSpark - PDF Library & Reader",
+  "description": "Browse Google Drive folders and PDF documents in an elegant bookshelf view with full-text search and an in-app reader.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
